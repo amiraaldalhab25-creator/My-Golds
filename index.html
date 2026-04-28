@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>AMIRA GOLD SALE</title>
+</head>
+
+<body>
+
+<header>
+<nav>
+    <div class="logo">AMIRA GOLD TRADE</div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <ul class="nav-links" id="navLinks">
+        <li><a onclick="showSection('home')">Home</a></li>
+        <li><a onclick="showSection('collection')">Gold Library</a></li>
+        <li><a onclick="openForm('Custom Order')">Order</a></li>
+    </ul>
+</nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="active">
+    <div class="hero">
+        <div>
+            <h1>Timeless <span class="highlight">Gold</span></h1>
+            <button onclick="showSection('collection')" style="background:gold;">
+                View Gold Library
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- COLLECTION -->
+<section id="collection">
+    <h2 style="text-align:center;color:gold;">Gold Library</h2><br>
+
+    <div class="products-grid">
+
+        <div class="product-card">
+            <div class="product-image" style="background-image:url('10g.jpg')"></div>
+            <h3>Gold Chain</h3>
+            <div class="price">10 Grams</div>
+            <button onclick="openForm('10g Gold')" style="background:gold;">Order</button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image" style="background-image:url('100g.jpg')"></div>
+            <h3>Gold pieces</h3>
+            <div class="price">100 Grams</div>
+            <button onclick="openForm('100g Gold Bar')" style="background:gold;">Order</button>
+        </div>
+
+        <div class="product-card">
+            <div class="product-image" style="background-image:url('1kilo.jpg')"></div>
+            <h3>Gold Bar</h3>
+            <div class="price">1 Kilo</div>
+            <button onclick="openForm('1kg Gold Bar')" style="background:gold;">Order</button>
+        </div>
+
+        <!-- Add more products like this -->
+         <div class="product-card">  
+            <div class="product-image" style="background-image:url('IMG-20260427-WA0138.jpg')"></div>  
+            <h3>Gold</h3>  
+            <div class="price"> Gold Products</div>  
+            <button onclick="openForm('Signet Ring')" style="background:gold;">Order</button>  
+        </div> <br>  
+  <div class="product-card">  
+            <div class="product-image" style="background-image:url('IMG-20260427-WA0139.jpg')"></div>  
+            <h3>Gold</h3>  
+            <div class="price"> Gold Products</div>  
+            <button onclick="openForm('Signet Ring')" style="background:gold;">Order</button>  
+        </div> <br>  
+  <div class="product-card">  
+            <div class="product-image" style="background-image:url('IMG-20260427-WA0140.jpg')"></div>  
+            <h3>Gold</h3>  
+            <div class="price"> Gold Products</div>  
+            <button onclick="openForm('Signet Ring')" style="background:gold;">Order</button>  
+        </div> <br>  
+  <div class="product-card">  
+            <div class="product-image" style="background-image:url('IMG-20260427-WA0141.jpg')"></div>  
+            <h3>Gold</h3>  
+            <div class="price"> Gold Products</div>  
+            <button onclick="openForm('Signet Ring')" style="background:gold;">Order</button>  
+        </div> <br>  
+  <div class="product-card">  
+            <div class="product-image" style="background-image:url('IMG-20260427-WA0144.jpg')"></div>  
+            <h3>Gold</h3>  
+            <div class="price"> Gold Products</div>  
+            <button onclick="openForm('Signet Ring')" style="background:gold;">Order</button>  
+        </div> <br>  
+  <div class="product-card">  
+            <div class="product-image" style="background-image:url('IMG-20260427-WA0145.jpg')"></div>  
+            <h3>Gold</h3>  
+            <div class="price"> Gold Products</div>  
+            <button onclick="openForm('Signet Ring')" style="background:gold;">Order</button>  
+        </div> <br>  
+  <div class="product-card">  
+            <div class="product-image" style="background-image:url('IMG-20260427-WA0146.jpg')"></div>  
+            <h3>Gold</h3>  
+            <div class="price"> Gold Products</div>  
+            <button onclick="openForm('Signet Ring')" style="background:gold;">Order</button>  
+        </div> <br>  
+  <div class="product-card">  
+            <div class="product-image" style="background-image:url('IMG-20260427-WA0147.jpg')"></div>  
+            <h3>Gold</h3>  
+            <div class="price"> Gold Products</div>  
+            <button onclick="openForm('Signet Ring')" style="background:gold;">Order</button>  
+        </div> <br>  
+  <div class="product-card">  
+            <div class="product-image" style="background-image:url('IMG-20260427-WA0147.jpg')"></div>  
+            <h3>Gold</h3>  
+            <div class="price"> Gold Products</div>  
+            <button onclick="openForm('Signet Ring')" style="background:gold;">Order</button>  
+        </div> <br>  
+  <div class="product-card">  
+            <div class="product-image" style="background-image:url('IMG-20260427-WA0150.jpg')"></div>  
+            <h3>Gold</h3>  
+            <div class="price"> Gold Products</div>  
+            <button onclick="openForm('Signet Ring')" style="background:gold;">Order</button>  
+        </div> <br>  
+  <div class="product-card">  
+            <div class="product-image" style="background-image:url('IMG-20260427-WA0152.jpg')"></div>  
+            <h3>Gold</h3>  
+            <div class="price"> Gold Products</div>  
+            <button onclick="openForm('Signet Ring')" style="background:gold;">Order</button>  
+        </div> <br>  
+  <div class="product-card">  
+            <div class="product-image" style="background-image:url('IMG-20260427-WA0153.jpg')"></div>  
+            <h3>Gold</h3>  
+            <div class="price"> Gold Products</div>  
+            <button onclick="openForm('Signet Ring')" style="background:gold;">Order</button>  
+        </div> <br>  
+  <div class="product-card">  
+            <div class="product-image" style="background-image:url('IMG-20260427-WA0154.jpg')"></div>  
+            <h3>Gold</h3>  
+            <div class="price"> Gold Products</div>  
+            <button onclick="openForm('Signet Ring')" style="background:gold;">Order</button>  
+        </div> <br>  
+  <div class="product-card">  
+            <div class="product-image" style="background-image:url('IMG-20260427-WA0157.jpg')"></div>  
+            <h3>Gold</h3>  
+            <div class="price"> Gold Products</div>  
+            <button onclick="openForm('Signet Ring')" style="background:gold;">Order</button>  
+  </div>
+    </div>
+</section>
+
+<!-- ORDER FORM -->
+<div class="form-page" id="formPage">
+    <div class="form-container">
+        <h2>Checkout</h2>
+        <p id="orderProduct"></p>
+
+        <input id="fullName" placeholder="Full Name">
+        <input id="email" placeholder="Email">
+        <input id="country" placeholder="Country">
+        <input id="address" placeholder="Address">
+        <input id="grams" type="number" placeholder="Grams">
+        <input id="mobile" placeholder="Phone">
+
+        <button onclick="submitForm()" style="background:gold;">Submit</button>
+        <button onclick="closeForm()" style="background:#333;">Cancel</button>
+    </div>
+</div>
+
+<!-- SUCCESS -->
+<div id="successDialog" style="display:none;">
+    <h3>✅ Order Sent Successfully!</h3>
+    <p>We will get back to you shortly.</p>
+    <button onclick="closeSuccessDialog()">OK</button>
+</div>
+
+<!-- EMAILJS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+
+
+</body>
+</html>
